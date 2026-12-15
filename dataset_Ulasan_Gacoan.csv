@@ -1,0 +1,400 @@
+﻿id,teks_asli,teks_bersih,label,label_id,split,jml_kata,teks_terpotong,rating,label_lama,label_diubah,waktu_ulasan
+1,"nyaman, enak dan pelayanannya cepatt🫰🏻","nyaman, enak dan pelayanannya cepatt",positif,2,train,5,1,5,positif,Tidak,1 hari lalu
+2,Kerennnnnnn banget buat mie gacoan Mie no 1 didunia,Kerenn banget buat mie gacoan Mie no 1 didunia,positif,2,train,9,0,5,positif,Tidak,1 hari lalu
+3,petak umpet paling seger,petak umpet paling seger,positif,2,test,4,0,5,positif,Tidak,1 hari lalu
+4,mie gacoan level 2 fav,mie gacoan level 2 fav,positif,2,train,5,0,5,positif,Tidak,1 hari lalu
+5,Kinerja karyawan perbaiki inisial Q lupa catat costumer nunggu berjam jam disalip ama yg baru datang.. Pecat jg boleh.. Saya ga akan balik lagi sblm org itu ga disana,Kinerja karyawan perbaiki inisial Q lupa catat costumer nunggu berjam jam disalip ama yg baru datang.. Pecat jg boleh.. Saya ga akan balik lagi sblm org itu ga disana,negatif,0,train,29,0,5,positif,Ya,2 hari lalu
+6,"TOLONG SEDIAKAN SMOKING AREA!!! SAYA SEDANG MAKAN ,MEJA DEPAN DAN BELAKANG PADA MEROKOK SEMUA JUJUR ITU MENGGANGU KENYAMANAN","TOLONG SEDIAKAN SMOKING AREA!! SAYA SEDANG MAKAN ,MEJA DEPAN DAN BELAKANG PADA MEROKOK SEMUA JUJUR ITU MENGGANGU KENYAMANAN",positif,2,test,18,0,5,positif,Tidak,2 hari lalu
+7,"BIKIN CABANG DI KESESI ATA KAJEN PLISSS ,JUJUR ENAQQQQQQQQQQ BHANGETTTTTTT TPI JAUHHHHHHHHHHH","BIKIN CABANG DI KESESI ATA KAJEN PLISS ,JUJUR ENAQQ BHANGETT TPI JAUHH",positif,2,train,12,0,5,positif,Tidak,6 hari lalu
+9,Oke banget pelayanannya,Oke banget pelayanannya,positif,2,train,3,0,5,positif,Tidak,sebulan lalu
+10,"makananya enak, pelayanannya cepat","makananya enak, pelayanannya cepat",positif,2,train,4,0,4,positif,Tidak,sebulan lalu
+11,Cuma mau tanya kenapa bungkus takeaway nya sterefom ya bukan yg asli dr oultet nya yg ada tulisan nya gacoan,Cuma mau tanya kenapa bungkus takeaway nya sterefom ya bukan yg asli dr oultet nya yg ada tulisan nya gacoan,negatif,0,val,20,0,5,positif,Ya,sebulan lalu
+12,enak bangettt,enak bangett,positif,2,train,2,0,5,positif,Tidak,sebulan lalu
+13,makanan nya enak,makanan nya enak,positif,2,train,3,0,5,positif,Tidak,Diedit sebulan lalu
+15,Mantapppp,Mantapp,positif,2,train,1,0,5,positif,Tidak,sebulan lalu
+17,Bintang 5 pokonya,Bintang 5 pokonya,positif,2,test,3,0,5,positif,Tidak,sebulan lalu
+18,"Dalam kondisi ekonomi seperti ini, ini sangat berharga 🤩🤩","Dalam kondisi ekonomi seperti ini, ini sangat berharga",positif,2,val,8,1,5,positif,Tidak,sebulan lalu
+19,makannya enak sesuai sama lidah pekalongan es nya juga lengkap,makannya enak sesuai sama lidah pekalongan es nya juga lengkap,positif,2,train,10,0,5,positif,Tidak,sebulan lalu
+20,"PELAYAN LEBIH CEPAT,GAK LAMA BANGET BINTANG 5 SIH INI HEHE","PELAYAN LEBIH CEPAT,GAK LAMA BANGET BINTANG 5 SIH INI HEHE",positif,2,val,10,0,5,positif,Tidak,sebulan lalu
+21,"pelayanan mantap dan orang nya ramah-ramah,makanannya juga deliciouss","pelayanan mantap dan orang nya ramah-ramah,makanannya juga deliciouss",positif,2,train,8,0,5,positif,Tidak,sebulan lalu
+22,"Tempat nyaman, pelayanan cepat","Tempat nyaman, pelayanan cepat",positif,2,train,4,0,5,positif,Tidak,Diedit 2 bulan lalu
+23,"Pelayanan ramah, makanan oke, harga sangat terjangkauu👍🏻👍🏻","Pelayanan ramah, makanan oke, harga sangat terjangkauu",positif,2,train,7,1,5,positif,Tidak,2 bulan lalu
+24,"pegawainya lalai, yang baru datang udah dapat minumnya sedangkan saya nungguin hampir 1jam lebih sampai makananya dingin","pegawainya lalai, yang baru datang udah dapat minumnya sedangkan saya nungguin hampir 1jam lebih sampai makananya dingin",negatif,0,test,17,0,5,positif,Ya,2 bulan lalu
+25,"pesen es teh kayak pesen sembako, mie nya udah Dateng es teh Nye belom sampe mie nya dingin","pesen es teh kayak pesen sembako, mie nya udah Dateng es teh Nye belom sampe mie nya dingin",negatif,0,train,18,0,5,positif,Ya,2 bulan lalu
+26,"selalu rame pollll tempatnya, antrinya panjang banget harus sabar ia. gacoan tuh udah mah makanannya enakk2, harganya juga ramah bgt dikantong. worth to buy sihhhh!!! but imo tempatnya rada kureng nyaman. servicenya juga baikk gercep poll dan ramah2 waitersnya.","selalu rame poll tempatnya, antrinya panjang banget harus sabar ia. gacoan tuh udah mah makanannya enakk2, harganya juga ramah bgt dikantong. worth to buy sihh!! but imo tempatnya rada kureng nyaman. servicenya juga baikk gercep poll dan ramah2 waitersnya.",positif,2,train,39,0,5,positif,Tidak,Diedit 2 bulan lalu
+27,Makanannya udh jadi tpi minumnya lama bgt jadinya 1 jam lebih udah selesai makan baru dibuatin minumnya,Makanannya udh jadi tpi minumnya lama bgt jadinya 1 jam lebih udah selesai makan baru dibuatin minumnya,negatif,0,train,17,0,5,positif,Ya,2 bulan lalu
+28,"Kenapa sekarang pesanan harus diambil sendiri semua, jujur itu sangat merepotkan kami sebagai pembeli, belum lagi kalau pesanan kami banyak kami harus bolak balik mengambilnya, mana terkadang berat bawa nampannya takut tumpah..","Kenapa sekarang pesanan harus diambil sendiri semua, jujur itu sangat merepotkan kami sebagai pembeli, belum lagi kalau pesanan kami banyak kami harus bolak balik mengambilnya, mana terkadang berat bawa nampannya takut tumpah..",negatif,0,train,32,1,5,positif,Ya,2 bulan lalu
+29,"gacoan sekarang kureng, ga konsisten rasanya, apalagi sekarang pake sistem self service harus ambil pesenan sendiri, kemarin ada kejadian orang bawa pesenannya terus tumpah akhirnya gajadi makan.pesen buat gacoan mending balik ke system kaya awal dianterin sama crewnya, karna ga semua orang bisa bawa tray.","gacoan sekarang kureng, ga konsisten rasanya, apalagi sekarang pake sistem self service harus ambil pesenan sendiri, kemarin ada kejadian orang bawa pesenannya terus tumpah akhirnya gajadi makan.pesen buat gacoan mending balik ke system kaya awal dianterin sama crewnya, karna ga semua orang bisa bawa tray.",negatif,0,train,45,0,5,positif,Ya,2 bulan lalu
+30,"Tempat tidak nyaman , terlalu berisik , parkiran acak acakan","Tempat tidak nyaman , terlalu berisik , parkiran acak acakan",negatif,0,train,10,0,5,positif,Ya,2 bulan lalu
+31,"untuk pelayanan sangat baguss dan memuaskan serta rasanya enakkk,tempat cukup bersih dan terjagaaa.REKOMENDED!!!","untuk pelayanan sangat baguss dan memuaskan serta rasanya enakk,tempat cukup bersih dan terjagaa.REKOMENDED!!",positif,2,train,13,0,5,positif,Tidak,2 bulan lalu
+32,pemesanannya cepat dan tempatnya berdih,pemesanannya cepat dan tempatnya berdih,positif,2,train,5,0,5,positif,Tidak,2 bulan lalu
+33,sangat guutt anjai similikitiw,sangat guutt anjai similikitiw,positif,2,train,4,0,5,positif,Tidak,2 bulan lalu
+34,Pelayanan sangat bagus dan makanan sangat enak,Pelayanan sangat bagus dan makanan sangat enak,positif,2,train,7,0,5,positif,Tidak,2 bulan lalu
+35,AKUUU SUKAAA MAKANANNYAAAAA,AKUU SUKAA MAKANANNYAA,positif,2,train,3,0,5,positif,Tidak,2 bulan lalu
+36,Makanannya enak sekaliiiiii luvvvv,Makanannya enak sekalii luvv,positif,2,train,4,0,5,positif,Tidak,2 bulan lalu
+37,mienya enak josjis,mienya enak josjis,positif,2,train,3,0,5,positif,Tidak,Diedit 2 bulan lalu
+38,seru,seru,positif,2,test,1,0,5,positif,Tidak,Diedit 2 bulan lalu
+39,makanan nya sangat enak dan tempatnya sangat nyaman,makanan nya sangat enak dan tempatnya sangat nyaman,positif,2,test,8,0,5,positif,Tidak,2 bulan lalu
+40,pelayan nya ramah cepat juga datang e,pelayan nya ramah cepat juga datang e,positif,2,test,7,0,5,positif,Tidak,2 bulan lalu
+41,"makanan nya enak², tempat nya nyaman, luas bersih","makanan nya enak², tempat nya nyaman, luas bersih",positif,2,val,8,0,5,positif,Tidak,2 bulan lalu
+42,"enak guyss, sering banget kesini sama temen temen, tempatnya luas sama dudukannya bikin PW buat ngobrol¹, rekomen dehh🤩⭐⭐⭐⭐⭐","enak guyss, sering banget kesini sama temen temen, tempatnya luas sama dudukannya bikin PW buat ngobrol¹, rekomen dehh",positif,2,train,18,1,5,positif,Tidak,2 bulan lalu
+43,enak,enak,positif,2,train,1,0,5,positif,Tidak,2 bulan lalu
+44,gacoannya enak pelayanan nya ramah,gacoannya enak pelayanan nya ramah,positif,2,train,5,0,5,positif,Tidak,2 bulan lalu
+45,"rasanya enak bangett, pelayanan nya ramahh, bersih, rekomendasi deh buat kalian untuk kesinii🥰","rasanya enak bangett, pelayanan nya ramahh, bersih, rekomendasi deh buat kalian untuk kesinii",positif,2,train,13,1,5,positif,Tidak,2 bulan lalu
+46,"Pelayanananya ramah,tempatnya nyaman,harganya terjangkau","Pelayanananya ramah,tempatnya nyaman,harganya terjangkau",positif,2,val,4,0,5,positif,Tidak,2 bulan lalu
+47,BAIK MAKANAN NYA CEPAT,BAIK MAKANAN NYA CEPAT,positif,2,val,4,0,5,positif,Tidak,2 bulan lalu
+48,penyajiannya lumayan cepet gak kaya dulu,penyajiannya lumayan cepet gak kaya dulu,netral,1,test,6,0,3,netral,Tidak,2 bulan lalu
+49,Mienya mantap harganyaa murcee,Mienya mantap harganyaa murcee,positif,2,train,4,0,5,positif,Tidak,2 bulan lalu
+50,"mantap,saya cinta mie🤤🤤 udang kejouu🤤🤤🤤","mantap,saya cinta mie udang kejouu",positif,2,train,5,1,5,positif,Tidak,2 bulan lalu
+51,Makin kesini porsinya keliatan dikit,Makin kesini porsinya keliatan dikit,negatif,0,train,5,0,5,positif,Ya,2 bulan lalu
+52,"crue nya ramah tanggap, tempat nyaman, makanan minuman nya sesuai selalu anget","crue nya ramah tanggap, tempat nyaman, makanan minuman nya sesuai selalu anget",positif,2,test,12,0,5,positif,Tidak,2 bulan lalu
+53,"Gacoan dibungkus masih menggunakan styrofoam, ditempat cabang lain sudah menggunakan box kertas.","Gacoan dibungkus masih menggunakan styrofoam, ditempat cabang lain sudah menggunakan box kertas.",negatif,0,train,12,0,5,positif,Ya,3 bulan lalu
+54,Crew rama² tempat bersih nyaman buat kamu yg mau ngobrol sambil makan mie pedassssssss,Crew rama² tempat bersih nyaman buat kamu yg mau ngobrol sambil makan mie pedass,positif,2,train,14,0,5,positif,Tidak,Diedit 3 bulan lalu
+55,"Mohon bisa dievaluasi lagi SOP tentang ""dilarang membawa makanan atau minuman dari luar"". dimana mana sekarang sudah BOLEH membawa tumbler (IN THIS ECONOMY!). Bahkan di bioskop aja udah boleh. Yang ga boleh tuh kalau beli makanan atau","Mohon bisa dievaluasi lagi SOP tentang ""dilarang membawa makanan atau minuman dari luar"". dimana mana sekarang sudah BOLEH membawa tumbler (IN THIS ECONOMY!). Bahkan di bioskop aja udah boleh. Yang ga boleh tuh kalau beli makanan atau",negatif,0,train,37,1,5,positif,Ya,3 bulan lalu
+57,Bagus,Bagus,positif,2,train,1,0,5,positif,Tidak,Diedit 3 bulan lalu
+58,Tempat makan yg lgi viral,Tempat makan yg lgi viral,netral,1,train,5,0,5,positif,Ya,Diedit 3 bulan lalu
+59,"Tolong diperhatikan lagi ya tingkat kebersihan nya, jorok banget gelasnya masih ada bekas minuman sebelum nya.","Tolong diperhatikan lagi ya tingkat kebersihan nya, jorok banget gelasnya masih ada bekas minuman sebelum nya.",negatif,0,val,16,0,5,positif,Ya,3 bulan lalu
+60,"Rasanya enak, dan sepadan dengan harganya.","Rasanya enak, dan sepadan dengan harganya.",positif,2,test,6,0,4,positif,Tidak,3 bulan lalu
+61,sekarang mie nya ga basah kaya dulu cuma rasa pedes tok garing,sekarang mie nya ga basah kaya dulu cuma rasa pedes tok garing,negatif,0,train,12,0,1,negatif,Tidak,3 bulan lalu
+62,"Pelayanan tidak ramah, porsi,rasa berkurang","Pelayanan tidak ramah, porsi,rasa berkurang",negatif,0,train,5,0,3,netral,Ya,3 bulan lalu
+64,sangat enak,sangat enak,positif,2,train,2,0,5,positif,Tidak,4 bulan lalu
+65,tempatnya nyaman,tempatnya nyaman,positif,2,val,2,0,5,positif,Tidak,4 bulan lalu
+66,"sajian makanannya cepat, stafnya ramah","sajian makanannya cepat, stafnya ramah",positif,2,val,5,0,5,positif,Tidak,4 bulan lalu
+67,"pelayanan nya ramah ,rasanya enak dan harga terjangkau","pelayanan nya ramah ,rasanya enak dan harga terjangkau",positif,2,train,8,0,5,positif,Tidak,4 bulan lalu
+68,"Mie gacoannya enak tapi di level 1 nya menurut saya lumayan pedas,tempatnya bersih dan cepat penyajiannya","Mie gacoannya enak tapi di level 1 nya menurut saya lumayan pedas,tempatnya bersih dan cepat penyajiannya",positif,2,train,16,0,5,positif,Tidak,4 bulan lalu
+69,makanannya enak,makanannya enak,positif,2,test,2,0,5,positif,Tidak,4 bulan lalu
+70,tempat nya bersih dan nyaman dan pelayanan nya memuaskan makanan nya juga enak dan worth it di kantong,tempat nya bersih dan nyaman dan pelayanan nya memuaskan makanan nya juga enak dan worth it di kantong,positif,2,train,18,0,5,positif,Tidak,4 bulan lalu
+71,"pelayanan cepat, tempatnya nyaman, makanannya enak","pelayanan cepat, tempatnya nyaman, makanannya enak",positif,2,train,6,0,5,positif,Tidak,4 bulan lalu
+72,Tempat nyaman bersih,Tempat nyaman bersih,positif,2,test,3,0,5,positif,Tidak,4 bulan lalu
+73,"Sangat memuaskan,makanannya jga enak","Sangat memuaskan,makanannya jga enak",positif,2,val,4,0,5,positif,Tidak,4 bulan lalu
+74,"enak banget, pegawainya ramah","enak banget, pegawainya ramah",positif,2,train,4,0,5,positif,Tidak,4 bulan lalu
+75,pelayanannya sangat ramah,pelayanannya sangat ramah,positif,2,train,3,0,5,positif,Tidak,4 bulan lalu
+76,makanan nya sangat enak dan layanan nya ramah cepat,makanan nya sangat enak dan layanan nya ramah cepat,positif,2,train,9,0,5,positif,Tidak,4 bulan lalu
+78,enak dan memuaskan di gacoan sini,enak dan memuaskan di gacoan sini,positif,2,train,6,0,5,positif,Tidak,4 bulan lalu
+79,"Pelayanan sangat baik,menurut ku level 1 nya lumayan pedas","Pelayanan sangat baik,menurut ku level 1 nya lumayan pedas",positif,2,train,9,0,5,positif,Tidak,4 bulan lalu
+80,tolong (enak banget),tolong (enak banget),positif,2,train,3,0,5,positif,Tidak,4 bulan lalu
+81,Makanan dan Minumannya Lezat,Makanan dan Minumannya Lezat,positif,2,test,4,0,5,positif,Tidak,4 bulan lalu
+82,"pelayanannyaa oke, tempatnya bersih, makanya enak","pelayanannyaa oke, tempatnya bersih, makanya enak",positif,2,train,6,0,5,positif,Tidak,4 bulan lalu
+83,"Palayanan cepat, pegawai ramah, rasa oke konsisten","Palayanan cepat, pegawai ramah, rasa oke konsisten",positif,2,train,7,0,5,positif,Tidak,4 bulan lalu
+84,Harusnya boleh bawa tumbler. Sekarang semua tempat diperbolehkan membawa Tumbler. Ke bioskop saja sekarang diperbolehkan bawa tumbler,Harusnya boleh bawa tumbler. Sekarang semua tempat diperbolehkan membawa Tumbler. Ke bioskop saja sekarang diperbolehkan bawa tumbler,negatif,0,val,17,0,5,positif,Ya,4 bulan lalu
+86,Pelayanan sangat ramah,Pelayanan sangat ramah,positif,2,val,3,0,5,positif,Tidak,4 bulan lalu
+87,"Pelayanannya gercep, mie nya sama udang kejunya the bestt","Pelayanannya gercep, mie nya sama udang kejunya the bestt",positif,2,val,9,0,5,positif,Tidak,4 bulan lalu
+88,makanannya enakk,makanannya enakk,positif,2,train,2,0,5,positif,Tidak,4 bulan lalu
+89,"pesanan mantap, ga lama nunggunya. service oke","pesanan mantap, ga lama nunggunya. service oke",positif,2,train,7,0,5,positif,Tidak,4 bulan lalu
+90,penyajianya cepat dan makananya enakk👍🏿👍🏿👍🏿,penyajianya cepat dan makananya enakk,positif,2,test,5,1,5,positif,Tidak,4 bulan lalu
+91,Mantab,Mantab,positif,2,train,1,0,5,positif,Tidak,4 bulan lalu
+92,bintang 5 buat bu manajer faizah terimakasih banyak🙏🙏🙏🙏,bintang 5 buat bu manajer faizah terimakasih banyak,positif,2,train,8,1,5,positif,Tidak,4 bulan lalu
+93,Puas bangettt wort it😍😍😍😍,Puas bangett wort it,positif,2,train,4,1,5,positif,Tidak,4 bulan lalu
+94,"Kedai mie paling ramai, paling diminati dan paling pro di pekalongan, favorit bagi para penyuka masakan mie","Kedai mie paling ramai, paling diminati dan paling pro di pekalongan, favorit bagi para penyuka masakan mie",positif,2,train,17,0,5,positif,Tidak,5 bulan lalu
+95,Sdh pesan lngsg byr tp nunggu nya msh lama bnget hampir 1 jam,Sdh pesan lngsg byr tp nunggu nya msh lama bnget hampir 1 jam,negatif,0,train,13,0,5,positif,Ya,5 bulan lalu
+96,mienya pedas,mienya pedas,netral,1,train,2,0,5,positif,Ya,6 bulan lalu
+98,mantapp rasanya dan tempatnya sangat cocok buat nongkrong 🔥,mantapp rasanya dan tempatnya sangat cocok buat nongkrong,positif,2,train,8,1,5,positif,Tidak,7 bulan lalu
+99,jos jiss,jos jiss,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+100,"Mie nya bau dan ada rasa karet di mulut, pelayanan juga ga ramah, dibuat bingung, pada cape kali ya tapi makan disini jangan harap “customer adalah raja”","Mie nya bau dan ada rasa karet di mulut, pelayanan juga ga ramah, dibuat bingung, pada cape kali ya tapi makan disini jangan harap “customer adalah raja”",negatif,0,train,27,0,5,positif,Ya,7 bulan lalu
+101,pelayanan bagusss,pelayanan baguss,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+102,Pesan LV 3&4 yang datang LV 1&4,Pesan LV 3&4 yang datang LV 1&4,negatif,0,train,7,0,1,negatif,Tidak,7 bulan lalu
+103,Maaf iya kak saya mau kompolin sama pedagang mie gacoan jastip yang ada di seluruh pekalongan tolong kalo mau menerima pembeli harus ramah dong jangan masang muka judes dan galak ..tolong iya kak😡😤🙏,Maaf iya kak saya mau kompolin sama pedagang mie gacoan jastip yang ada di seluruh pekalongan tolong kalo mau menerima pembeli harus ramah dong jangan masang muka judes dan galak ..tolong iya kak,negatif,0,train,33,1,5,positif,Ya,7 bulan lalu
+104,OVERALL RECOMMENDED 👍👍 Menulis ulasan dan menambahkan rating tempat,OVERALL RECOMMENDED,positif,2,train,2,1,5,positif,Tidak,7 bulan lalu
+105,"Masih jadi favorit Camilan & es tujuan si bocil mau siang or mlm untungnya Deket rumah karena bocil suka mendadak dangdut minta jajan kesini, nyaman kalo bukan jam crowded, pokoknya udang keju paling fav","Masih jadi favorit Camilan & es tujuan si bocil mau siang or mlm untungnya Deket rumah karena bocil suka mendadak dangdut minta jajan kesini, nyaman kalo bukan jam crowded, pokoknya udang keju paling fav",positif,2,test,34,0,5,positif,Tidak,Diedit 7 bulan lalu
+106,makanan nyaa enak bintang lima dehh tempat nyaa juga nyamann,makanan nyaa enak bintang lima dehh tempat nyaa juga nyamann,positif,2,train,10,0,5,positif,Tidak,7 bulan lalu
+107,makanan nyaa enakk tempatnya nyamann,makanan nyaa enakk tempatnya nyamann,positif,2,train,5,0,5,positif,Tidak,7 bulan lalu
+108,pelayanannya baik ramah,pelayanannya baik ramah,positif,2,train,3,0,5,positif,Tidak,7 bulan lalu
+109,"makanannya enakkk bangetttt, kaka kasirnya ramahh dan suasana enakkk ademmmmm nyaman deh","makanannya enakk bangett, kaka kasirnya ramahh dan suasana enakk ademm nyaman deh",positif,2,train,12,0,5,positif,Tidak,7 bulan lalu
+110,"tempatnya nyaman, manakan enak","tempatnya nyaman, manakan enak",positif,2,train,4,0,5,positif,Tidak,7 bulan lalu
+111,Bukan hanya menyajikan makanan dan minuman yang enak namu juga pelayanannya juga sangat memuaskan 👍🏼👍🏼👍🏼👍🏼👍🏼👍🏼👍🏼👍🏼🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼,Bukan hanya menyajikan makanan dan minuman yang enak namu juga pelayanannya juga sangat memuaskan,positif,2,train,14,1,5,positif,Tidak,7 bulan lalu
+112,kurang ramah 👎🏻👎🏻👎🏻👎🏻,kurang ramah,negatif,0,train,2,1,1,negatif,Tidak,7 bulan lalu
+113,"menejemen nya buruk banget,udah tau ada jastip malah aplikasi online nya dibuka bikin lama aja,kalo mau ada jastip aplikasi dimatiin terus kasih waktu buat jastip sama ojol sendiri semisal khusus jastip jam 6-10 pagi terus setelah itu","menejemen nya buruk banget,udah tau ada jastip malah aplikasi online nya dibuka bikin lama aja,kalo mau ada jastip aplikasi dimatiin terus kasih waktu buat jastip sama ojol sendiri semisal khusus jastip jam 6-10 pagi terus setelah itu",negatif,0,val,37,1,5,positif,Ya,Diedit 7 bulan lalu
+114,"Tempatnya nyaman, pelayanannya ramah dan nyaman banget buat makan","Tempatnya nyaman, pelayanannya ramah dan nyaman banget buat makan",positif,2,train,9,0,5,positif,Tidak,7 bulan lalu
+115,pelayanan baik,pelayanan baik,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+116,karyawannya ramahh,karyawannya ramahh,positif,2,val,2,0,5,positif,Tidak,7 bulan lalu
+117,makanannya enakk orang²nya ramah,makanannya enakk orang²nya ramah,positif,2,train,4,0,5,positif,Tidak,7 bulan lalu
+118,"pelayanan buruk orang lagi makan enak enak sambil ngobrol tiba tiba didatengi petugas terus disuruh ngasi bintang 5, dan ditungguin sampe bener bener ngasi bintang 5,.. ditambah gacoan sekarang","pelayanan buruk orang lagi makan enak enak sambil ngobrol tiba tiba didatengi petugas terus disuruh ngasi bintang 5, dan ditungguin sampe bener bener ngasi bintang 5,.. ditambah gacoan sekarang",negatif,0,val,29,1,5,positif,Ya,7 bulan lalu
+119,Pelayanannya oke trus tempatnya bersih guys,Pelayanannya oke trus tempatnya bersih guys,positif,2,test,6,0,5,positif,Tidak,7 bulan lalu
+120,"Pelayanan nya bagus, untuk makanan nya juga enak, sangat memuaskan","Pelayanan nya bagus, untuk makanan nya juga enak, sangat memuaskan",positif,2,train,10,0,5,positif,Tidak,7 bulan lalu
+121,pelayanan bagus dan cepat,pelayanan bagus dan cepat,positif,2,train,4,0,5,positif,Tidak,7 bulan lalu
+122,pelayanan bagus,pelayanan bagus,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+123,"Selalu pesan online di jam siang, tetapi selalu lama karena ada jastip kata kurirnya ini emg selalu ada jastip trs setiap harinya? Pesen dikit tapi lama kasian drivernya jugaa kasiann saya yg nunggu lama jugaa😭 pliss kalau jm makan siang atau rame jastip nya di pending dulu","Selalu pesan online di jam siang, tetapi selalu lama karena ada jastip kata kurirnya ini emg selalu ada jastip trs setiap harinya? Pesen dikit tapi lama kasian drivernya jugaa kasiann saya yg nunggu lama jugaa pliss kalau jm makan siang atau rame jastip nya di pending dulu",negatif,0,train,47,1,5,positif,Ya,7 bulan lalu
+124,"enak, ngga pernah bosenn","enak, ngga pernah bosenn",positif,2,train,4,0,5,positif,Tidak,7 bulan lalu
+125,Enak sekali🤤,Enak sekali,positif,2,train,2,1,5,positif,Tidak,7 bulan lalu
+126,Mantap,Mantap,positif,2,val,1,0,5,positif,Tidak,7 bulan lalu
+127,Payungnya tidak cukup besar.,Payungnya tidak cukup besar.,negatif,0,test,4,0,5,positif,Ya,7 bulan lalu
+128,Ruameeee pol,Ruamee pol,netral,1,train,2,0,5,positif,Ya,7 bulan lalu
+129,Tempatnya asik,Tempatnya asik,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+130,"Pelayanannya ramah, cepat dan baik","Pelayanannya ramah, cepat dan baik",positif,2,train,5,0,5,positif,Tidak,7 bulan lalu
+131,pelayanannyaa ramahh tempatnya juga nyaman,pelayanannyaa ramahh tempatnya juga nyaman,positif,2,train,5,0,5,positif,Tidak,7 bulan lalu
+132,layanannya ramah,layanannya ramah,positif,2,val,2,0,5,positif,Tidak,7 bulan lalu
+133,Oke bgt,Oke bgt,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+134,enak gais,enak gais,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+135,"pelayannya judes banget,lagi tanya langsung dipotong, nunggunya lama,makanannya juga diambil sendiri gk dianter","pelayannya judes banget,lagi tanya langsung dipotong, nunggunya lama,makanannya juga diambil sendiri gk dianter",negatif,0,test,13,0,5,positif,Ya,7 bulan lalu
+136,Makan di gacoan ini memang the best karna pelayanannya cepat porsi makanannya jugaa pas level kepedeann nya juga pas,Makan di gacoan ini memang the best karna pelayanannya cepat porsi makanannya jugaa pas level kepedeann nya juga pas,positif,2,test,19,0,5,positif,Tidak,7 bulan lalu
+137,"Seru, pelayanannya ramah","Seru, pelayanannya ramah",positif,2,train,3,0,5,positif,Tidak,7 bulan lalu
+138,bagus seru josjis mantap buat nongkrong yeyyy,bagus seru josjis mantap buat nongkrong yeyy,positif,2,test,7,0,4,positif,Tidak,7 bulan lalu
+139,Karyawannya gemoy,Karyawannya gemoy,positif,2,train,2,0,5,positif,Tidak,7 bulan lalu
+140,sumpit nya 1 doang bjir,sumpit nya 1 doang bjir,negatif,0,train,5,0,5,positif,Ya,7 bulan lalu
+141,"pertama kali kesini abis bgt lebaran, rame seperti biasa. apresiasi banget untuk para staffnya yang ramah dan tanggung jawab. tadi sempet waiting list ga lama memang, tapi itu trnyata dibagian belakang banyak yang kosong. sedangkan didepan","pertama kali kesini abis bgt lebaran, rame seperti biasa. apresiasi banget untuk para staffnya yang ramah dan tanggung jawab. tadi sempet waiting list ga lama memang, tapi itu trnyata dibagian belakang banyak yang kosong. sedangkan didepan",netral,1,train,36,1,5,positif,Ya,7 bulan lalu
+142,"Beuhh lambat banget, di tambah Take away bungkusnya pakai sterofoam masih mending tukang mie gerobak bungkusnya plastik+sterofoam.. Dimana² saya beli gacoan bungkus ya kardus original, di bekasi, di bandung, jkt, baru nemu di sini mie gacoan pakai sterofoam..kocak.. .","Beuhh lambat banget, di tambah Take away bungkusnya pakai sterofoam masih mending tukang mie gerobak bungkusnya plastik+sterofoam.. Dimana² saya beli gacoan bungkus ya kardus original, di bekasi, di bandung, jkt, baru nemu di sini mie gacoan pakai sterofoam..kocak.. .",negatif,0,val,39,0,5,positif,Ya,7 bulan lalu
+143,"Pelayanannya kurang bagus, mba mba nya judes tidak ramah,tidak sopan. Jadiii gak mood","Pelayanannya kurang bagus, mba mba nya judes tidak ramah,tidak sopan. Jadii gak mood",negatif,0,train,13,0,5,positif,Ya,Diedit 7 bulan lalu
+144,metode pesannya ribet,metode pesannya ribet,negatif,0,train,3,0,1,negatif,Tidak,7 bulan lalu
+145,"Baik: Makanan standar, tempat nyaman tapi sedikit ramai dan berisik. Buruk: kenapa harus ada petugas parkir dan bayar? Kenapa tidak disediakan dan gratis oleh gacoan","Baik: Makanan standar, tempat nyaman tapi sedikit ramai dan berisik. Buruk: kenapa harus ada petugas parkir dan bayar? Kenapa tidak disediakan dan gratis oleh gacoan",netral,1,train,25,0,5,positif,Ya,7 bulan lalu
+146,bisa ga sih tukang parkirnya kasih aturan yang sopannnnnn!!!!! gaush resek baru mau parkir omonganya ga ngenakin minimal ramah ramah malahan omonganya ga benerrr blasss!!!!!!!!!!!,bisa ga sih tukang parkirnya kasih aturan yang sopann!! gaush resek baru mau parkir omonganya ga ngenakin minimal ramah ramah malahan omonganya ga benerr blass!!,negatif,0,val,25,0,5,positif,Ya,8 bulan lalu
+147,Sangat terkesan 👍👍,Sangat terkesan,positif,2,test,2,1,5,positif,Tidak,Diedit 8 bulan lalu
+148,"tempat nya nyaman, layanannya juga ramah ramah dan baik makananya jugaa enakkk","tempat nya nyaman, layanannya juga ramah ramah dan baik makananya jugaa enakk",positif,2,train,12,0,5,positif,Tidak,8 bulan lalu
+149,Sekarang penjual adalah Raja Kita beli tp kaya pelayan suruh ambil pesanan sendiri Apa gunanya pelayan (karyawan) Mau mengurangi pekerja tp mayah pembeli,Sekarang penjual adalah Raja Kita beli tp kaya pelayan suruh ambil pesanan sendiri Apa gunanya pelayan (karyawan) Mau mengurangi pekerja tp mayah pembeli,negatif,0,train,23,0,5,positif,Ya,Diedit 8 bulan lalu
+150,makananya enak,makananya enak,positif,2,train,2,0,5,positif,Tidak,8 bulan lalu
+151,"ENAK BANGET, TEMPATNYA JUGA ADEMM, PELAYANANYA BAGUS","ENAK BANGET, TEMPATNYA JUGA ADEMM, PELAYANANYA BAGUS",positif,2,train,7,0,5,positif,Tidak,8 bulan lalu
+152,"Makanannua enak , pelayanan nya baik","Makanannua enak , pelayanan nya baik",positif,2,train,6,0,5,positif,Tidak,8 bulan lalu
+153,"pelayanan baik ramah, rasanya juga enak intinya kalian harus kesini harganya juga worth it bangett😍😍😍","pelayanan baik ramah, rasanya juga enak intinya kalian harus kesini harganya juga worth it bangett",positif,2,val,15,1,5,positif,Tidak,8 bulan lalu
+154,Enak bet,Enak bet,positif,2,train,2,0,5,positif,Tidak,8 bulan lalu
+155,Enak poll,Enak poll,positif,2,train,2,0,5,positif,Tidak,8 bulan lalu
+156,"udah kecanduan bgttt sm gacoan aplg lumpia udangnyaa,secanduuu liatt senyumann my lufff","udah kecanduan bgtt sm gacoan aplg lumpia udangnyaa,secanduu liatt senyumann my luff",positif,2,train,12,0,5,positif,Tidak,8 bulan lalu
+157,"rasa masih terjaga,antrian lebih flesible ga ngantri lama","rasa masih terjaga,antrian lebih flesible ga ngantri lama",positif,2,train,8,0,5,positif,Tidak,8 bulan lalu
+158,rekomendasi untuk nongki simpel,rekomendasi untuk nongki simpel,positif,2,val,4,0,4,positif,Tidak,8 bulan lalu
+159,Enak dn pelayanan bgs,Enak dn pelayanan bgs,positif,2,train,4,0,5,positif,Tidak,8 bulan lalu
+160,menurut saya untuk segi makanannya enak banget pas manis gurih asinnya... untuk pelayanannya juga oke dan cepet datangnya,menurut saya untuk segi makanannya enak banget pas manis gurih asinnya.. untuk pelayanannya juga oke dan cepet datangnya,positif,2,train,18,0,5,positif,Tidak,8 bulan lalu
+161,"gacoan rekomended for everyonee krna makanannya enak-enak, harganya murah, dan tempatnya nyaman bangettt.. jos jiss👍","gacoan rekomended for everyonee krna makanannya enak-enak, harganya murah, dan tempatnya nyaman bangett.. jos jiss",positif,2,val,15,1,5,positif,Tidak,8 bulan lalu
+162,"nyaman bgt bukber disini bareng temen. pelayanan cepet, dan tempatnya bersihh","nyaman bgt bukber disini bareng temen. pelayanan cepet, dan tempatnya bersihh",positif,2,train,11,0,5,positif,Tidak,8 bulan lalu
+163,"Enak banget, rekomended pokoknya👍","Enak banget, rekomended pokoknya",positif,2,val,4,1,5,positif,Tidak,8 bulan lalu
+164,"makanan nyaa enakk bangett , tempatnya juga bersihh dan nyamann","makanan nyaa enakk bangett , tempatnya juga bersihh dan nyamann",positif,2,train,10,0,5,positif,Tidak,8 bulan lalu
+165,"enak, pelayanan baik, tempat nya nyaman","enak, pelayanan baik, tempat nya nyaman",positif,2,train,6,0,5,positif,Tidak,8 bulan lalu
+166,"pelayanannya ramah, tempatnya nyaman, makanannya enak, dan suasananya juga nyaman buat makan sambil nyantai","pelayanannya ramah, tempatnya nyaman, makanannya enak, dan suasananya juga nyaman buat makan sambil nyantai",positif,2,test,14,0,5,positif,Tidak,8 bulan lalu
+167,"enak,pelayanann okee,suasananya adem sejuk menyenangkan","enak,pelayanann okee,suasananya adem sejuk menyenangkan",positif,2,train,5,0,5,positif,Tidak,8 bulan lalu
+168,"tempatnya nyaman,friendly buat ngajak keluarga,pelayanannya juga cepat","tempatnya nyaman,friendly buat ngajak keluarga,pelayanannya juga cepat",positif,2,train,7,0,5,positif,Tidak,8 bulan lalu
+169,Pelayanan dan makanannya bintang 5,Pelayanan dan makanannya bintang 5,positif,2,train,5,0,5,positif,Tidak,8 bulan lalu
+170,"enak, murah tempatnya bagus","enak, murah tempatnya bagus",positif,2,train,4,0,5,positif,Tidak,8 bulan lalu
+171,Makanan cukup enak seperti mie gacoan pada umumnya. Yg agak kurang di penentuan tempat duduk sih. Kalau misal order bisa scan harusnya ketentuan duduk dimananya pelanggan bisa pilih sendiri ga sii,Makanan cukup enak seperti mie gacoan pada umumnya. Yg agak kurang di penentuan tempat duduk sih. Kalau misal order bisa scan harusnya ketentuan duduk dimananya pelanggan bisa pilih sendiri ga sii,netral,1,test,31,0,5,positif,Ya,8 bulan lalu
+172,"enak banget, ga pernah kecawain gacoan mah👻🤍","enak banget, ga pernah kecawain gacoan mah",positif,2,train,7,1,5,positif,Tidak,8 bulan lalu
+173,tempatnya nyaman pelayanan nya juga ramah,tempatnya nyaman pelayanan nya juga ramah,positif,2,train,6,0,5,positif,Tidak,8 bulan lalu
+174,"Tempatnya bersih, pelayanannya cepat dan ramah. Recommended deh","Tempatnya bersih, pelayanannya cepat dan ramah. Recommended deh",positif,2,val,8,0,5,positif,Tidak,8 bulan lalu
+175,Memuaskann,Memuaskann,positif,2,test,1,0,5,positif,Tidak,8 bulan lalu
+176,nyaman tempatnya,nyaman tempatnya,positif,2,train,2,0,5,positif,Tidak,8 bulan lalu
+177,Pelayanan nya ramah kakak,Pelayanan nya ramah kakak,positif,2,val,4,0,4,positif,Tidak,8 bulan lalu
+178,Makanannya enak dan tempat nya nyaman.. 👍😀,Makanannya enak dan tempat nya nyaman..,positif,2,train,6,1,5,positif,Tidak,8 bulan lalu
+179,"Tempatnya nyaman dan pelayanannya super cepat, rekomended","Tempatnya nyaman dan pelayanannya super cepat, rekomended",positif,2,train,7,0,5,positif,Tidak,8 bulan lalu
+181,"asik, gemejoz, es teklek nya juara untuk menahan dahaga saat puasa ((yang halangan halangan aja))","asik, gemejoz, es teklek nya juara untuk menahan dahaga saat puasa ((yang halangan halangan aja))",positif,2,test,15,0,5,positif,Tidak,8 bulan lalu
+182,Rame terus pelayanan menggunakan aplikasi,Rame terus pelayanan menggunakan aplikasi,netral,1,train,5,0,5,positif,Ya,8 bulan lalu
+183,Mantap sekali,Mantap sekali,positif,2,train,2,0,5,positif,Tidak,8 bulan lalu
+184,"sejauh ini tidak ada yang membuat ragu untuk kembali kesini,","sejauh ini tidak ada yang membuat ragu untuk kembali kesini,",positif,2,train,10,0,4,positif,Tidak,8 bulan lalu
+185,menyenangkan makanannya enak untuk ruangan outdoor agak sedikit panas,menyenangkan makanannya enak untuk ruangan outdoor agak sedikit panas,positif,2,test,9,0,5,positif,Tidak,8 bulan lalu
+186,"Mantap, pelayanan tambah oke Tapi kalo customer ibu ibu pasti bingung hehe","Mantap, pelayanan tambah oke Tapi kalo customer ibu ibu pasti bingung hehe",positif,2,train,12,0,5,positif,Tidak,8 bulan lalu
+188,"makanannya enak, tempatnya nyaman & pelayanan ramah.","makanannya enak, tempatnya nyaman & pelayanan ramah.",positif,2,train,7,0,5,positif,Tidak,8 bulan lalu
+189,enak mie nya,enak mie nya,positif,2,train,3,0,5,positif,Tidak,8 bulan lalu
+190,"Gokilll, gacoan Pekalongan best sih, yang kurang bagian kebersihan aja sih, mohon ditingkatkan lagi yaaa, menanti gacoan semakin menyebar keseluruh indonesia!!","Gokill, gacoan Pekalongan best sih, yang kurang bagian kebersihan aja sih, mohon ditingkatkan lagi yaa, menanti gacoan semakin menyebar keseluruh indonesia!!",positif,2,train,21,0,5,positif,Tidak,8 bulan lalu
+191,Sangat enakk tapi pedas,Sangat enakk tapi pedas,positif,2,train,4,0,5,positif,Tidak,8 bulan lalu
+192,"Makanan nya enak, worth to buy","Makanan nya enak, worth to buy",positif,2,test,6,0,5,positif,Tidak,8 bulan lalu
+193,"gacoan podosugih itu jadi opsipenyelamat kaloo pas bingung mau makan apa selain rasanya yg enak, gacoan podosugih jg deket dr rumah,tempatnya pun emng nyaman dan bersih, pelayanannya pun juga oke👍🏻👍🏻👍🏻","gacoan podosugih itu jadi opsipenyelamat kaloo pas bingung mau makan apa selain rasanya yg enak, gacoan podosugih jg deket dr rumah,tempatnya pun emng nyaman dan bersih, pelayanannya pun juga oke",positif,2,train,30,1,5,positif,Tidak,8 bulan lalu
+194,"Enak makanannya, murah-murah juga harganya, pelayanannya ramah juga. Pokoknya top","Enak makanannya, murah-murah juga harganya, pelayanannya ramah juga. Pokoknya top",positif,2,train,10,0,5,positif,Tidak,8 bulan lalu
+195,"Sudah langganan sih , tempat nya luas banget , jadi walaupun ramai banget jangan takut gak kebagian tempat duduk👏","Sudah langganan sih , tempat nya luas banget , jadi walaupun ramai banget jangan takut gak kebagian tempat duduk",positif,2,train,19,1,5,positif,Tidak,8 bulan lalu
+196,"Pelayanannya sangat ramah, kebersihan terjaga,hargai terjangkau","Pelayanannya sangat ramah, kebersihan terjaga,hargai terjangkau",positif,2,train,6,0,5,positif,Tidak,8 bulan lalu
+197,"pelayanannya bagus, makanan nya enakk bngtt , parkirannya juga luass, semenjak ada kode qr antrian nya ngga terlalu penyangga, good jood gacoan pkl🫰","pelayanannya bagus, makanan nya enakk bngtt , parkirannya juga luass, semenjak ada kode qr antrian nya ngga terlalu penyangga, good jood gacoan pkl",positif,2,train,23,1,5,positif,Tidak,8 bulan lalu
+198,"selalu puas sih dengan pelayanannya, mantap👍","selalu puas sih dengan pelayanannya, mantap",positif,2,train,6,1,5,positif,Tidak,8 bulan lalu
+199,nyaman bgt pokoknya makan mie disini👍✅,nyaman bgt pokoknya makan mie disini,positif,2,train,6,1,5,positif,Tidak,8 bulan lalu
+200,nyaman dan aman,nyaman dan aman,positif,2,train,3,0,5,positif,Tidak,8 bulan lalu
+201,"Nyaman,bersih","Nyaman,bersih",positif,2,test,1,0,5,positif,Tidak,8 bulan lalu
+203,"Pelayanannya ramah , tempatnya bersih , makananan minumannya sesuai selera anak muda","Pelayanannya ramah , tempatnya bersih , makananan minumannya sesuai selera anak muda",positif,2,train,12,0,5,positif,Tidak,8 bulan lalu
+204,"Makanan enak harga terjangkau, cuma pelayanannya yg kurang menurutku , agak ribet juga sekarang .. jadi lebih suka beli lewat apk","Makanan enak harga terjangkau, cuma pelayanannya yg kurang menurutku , agak ribet juga sekarang .. jadi lebih suka beli lewat apk",netral,1,val,21,0,5,positif,Ya,Diedit 8 bulan lalu
+205,"Punten kalo belum siap pembayaran Qris yang langsung di meja jangan diterapkan, setengah jam lebih saya mengurus pembayaran tidak selesai sampai antri untuk pembayaran cash tetap tidak selesai selesai. Jawaban kasir sama pelayannya beda. Sangat tidak rekomendasi gacoan 1","Punten kalo belum siap pembayaran Qris yang langsung di meja jangan diterapkan, setengah jam lebih saya mengurus pembayaran tidak selesai sampai antri untuk pembayaran cash tetap tidak selesai selesai. Jawaban kasir sama pelayannya beda. Sangat tidak rekomendasi gacoan 1",negatif,0,train,39,0,5,positif,Ya,9 bulan lalu
+206,"makanannya enak , pedes nya pas , pelayanannya ramah","makanannya enak , pedes nya pas , pelayanannya ramah",positif,2,train,9,0,5,positif,Tidak,9 bulan lalu
+207,pelayanan baik dan whort ith,pelayanan baik dan whort ith,positif,2,test,5,0,5,positif,Tidak,9 bulan lalu
+208,enakkk dan pelayanannya baikkkk,enakk dan pelayanannya baikk,positif,2,train,4,0,5,positif,Tidak,9 bulan lalu
+209,cukup baik untuk sekarang cuman sekarang agak pedes waktu pesen level paling kecil,cukup baik untuk sekarang cuman sekarang agak pedes waktu pesen level paling kecil,netral,1,train,13,0,5,positif,Ya,9 bulan lalu
+210,"Pelayanan nya ramah, rasa makananya juga worth it buat anak mudaa sekarang dan harga masih terjangkau😋","Pelayanan nya ramah, rasa makananya juga worth it buat anak mudaa sekarang dan harga masih terjangkau",positif,2,train,16,1,5,positif,Tidak,9 bulan lalu
+211,"makanan nya enak porsi cukup, pelayanan cukup baik, suasana tenang","makanan nya enak porsi cukup, pelayanan cukup baik, suasana tenang",positif,2,train,10,0,5,positif,Tidak,9 bulan lalu
+212,"tolong untuk karyawan yang cowo diajari sopan santun lagi, karena sudah melakukan pelecehan seksual secara verbal terhadap customer saat sedang mengambil makanan, ada segerombolan karyawan cowo-cowo yang melakukan pelecehan dengan","tolong untuk karyawan yang cowo diajari sopan santun lagi, karena sudah melakukan pelecehan seksual secara verbal terhadap customer saat sedang mengambil makanan, ada segerombolan karyawan cowo-cowo yang melakukan pelecehan dengan",negatif,0,val,30,1,5,positif,Ya,9 bulan lalu
+213,"Kalo nyari suasana jelas bukan disini, karena tempatnya ramai dan bising, apalagi kalau ada anak anak berlarian kesana kemari di lantai satu, untuk makanan ya standar sesuai dengan menu, cuman menurut saya rasa pedasnya sering ngga","Kalo nyari suasana jelas bukan disini, karena tempatnya ramai dan bising, apalagi kalau ada anak anak berlarian kesana kemari di lantai satu, untuk makanan ya standar sesuai dengan menu, cuman menurut saya rasa pedasnya sering ngga",netral,1,train,36,1,5,positif,Ya,9 bulan lalu
+214,Pas rame lu mesti bawa mainan dari rumah biar ga boring gees..,Pas rame lu mesti bawa mainan dari rumah biar ga boring gees..,negatif,0,train,12,0,5,positif,Ya,9 bulan lalu
+215,"pelayanannyabsangat baikkk, makanannya enak enakk","pelayanannyabsangat baikk, makanannya enak enakk",positif,2,train,5,0,5,positif,Tidak,9 bulan lalu
+216,Selalu rame,Selalu rame,netral,1,train,2,0,5,positif,Ya,9 bulan lalu
+217,kataku mau makan ribett dg SOP skrg. pdhl anakku suka ngjk makan ditempat biarpun makanan diambil sndiri tp dg scanbarcod itu bikin males dh gamau kesana lg,kataku mau makan ribett dg SOP skrg. pdhl anakku suka ngjk makan ditempat biarpun makanan diambil sndiri tp dg scanbarcod itu bikin males dh gamau kesana lg,negatif,0,train,27,0,5,positif,Ya,10 bulan lalu
+218,pelayanan nya ribet...,pelayanan nya ribet..,negatif,0,train,3,0,5,positif,Ya,10 bulan lalu
+219,"Tolong lah sistemnya di perbarui lagi, dan tolong pelayanan juga di perketat masak 1 orang ngurusin sana sini, dan makanan pun jadinya gak bareng dengan minuman alhasil makanan jadi agak keras dan minum baru datang","Tolong lah sistemnya di perbarui lagi, dan tolong pelayanan juga di perketat masak 1 orang ngurusin sana sini, dan makanan pun jadinya gak bareng dengan minuman alhasil makanan jadi agak keras dan minum baru datang",negatif,0,train,35,0,5,positif,Ya,10 bulan lalu
+220,"Nunggu makan 15 menitan,giliran nunggu minum sama udang keju dan udang rambutan ya Allah lama pol hampir satu jam Kalau bisa rekrut lagi karyawan yang lebih banyak kak,dan sistem pemesanannya juga dibenahi","Nunggu makan 15 menitan,giliran nunggu minum sama udang keju dan udang rambutan ya Allah lama pol hampir satu jam Kalau bisa rekrut lagi karyawan yang lebih banyak kak,dan sistem pemesanannya juga dibenahi",negatif,0,val,32,0,5,positif,Ya,10 bulan lalu
+221,"Semakin kacau.. Semenjak pakai barcode jadi lama banget pelayanan nya , harus bolak balik ambil makanan nya sendiri ,, tanpa antri pesan tapi tambah lama ,,","Semakin kacau.. Semenjak pakai barcode jadi lama banget pelayanan nya , harus bolak balik ambil makanan nya sendiri ,, tanpa antri pesan tapi tambah lama ,,",negatif,0,train,26,0,5,positif,Ya,10 bulan lalu
+222,Ada kecoa terbang tapi karyawannya gak ngeh . Takut banget nemplok dimakanan😭😭😭,Ada kecoa terbang tapi karyawannya gak ngeh . Takut banget nemplok dimakanan,negatif,0,train,12,1,5,positif,Ya,10 bulan lalu
+223,"Gacoan Pekalongan tempatnya cukup luas dan nyaman. Menu variatif, rasa mienya khas Gacoan, dan harganya masih terjangkau. Pelayanan oke walau kadang harus nunggu saat ramai. Overall masih jadi pilihan aman buat makan cepat bareng temen🤏🏻","Gacoan Pekalongan tempatnya cukup luas dan nyaman. Menu variatif, rasa mienya khas Gacoan, dan harganya masih terjangkau. Pelayanan oke walau kadang harus nunggu saat ramai. Overall masih jadi pilihan aman buat makan cepat bareng temen",positif,2,test,35,1,5,positif,Tidak,10 bulan lalu
+224,"konsumen banyak tempat sedia tissu minim,kalo habis ngga langsung direvil.","konsumen banyak tempat sedia tissu minim,kalo habis ngga langsung direvil.",negatif,0,train,10,0,4,positif,Ya,10 bulan lalu
+225,"makanan enak, pelayanannya juga cepet,tempat bersihhh🥰","makanan enak, pelayanannya juga cepet,tempat bersihh",positif,2,train,6,1,5,positif,Tidak,10 bulan lalu
+226,Enak rekomen banget pelayanan juga ramah,Enak rekomen banget pelayanan juga ramah,positif,2,train,6,0,5,positif,Tidak,10 bulan lalu
+227,tempatnya lumayan gerah bagusnya kalau mau berkunjung enaknya sore dan malam hari,tempatnya lumayan gerah bagusnya kalau mau berkunjung enaknya sore dan malam hari,netral,1,test,12,0,5,positif,Ya,10 bulan lalu
+228,Bagus pelayananya,Bagus pelayananya,positif,2,train,2,0,5,positif,Tidak,10 bulan lalu
+229,"Meja kotor masih melekat dg minyak, ga cozy.","Meja kotor masih melekat dg minyak, ga cozy.",negatif,0,train,8,0,1,negatif,Tidak,10 bulan lalu
+230,"Mienya udah gak seenak dulu entah kenapa ada yang kurang, harganya yang di cantumkan di papan beda sama yang di bayar, tetep murah si, dan parkir mobilnya susah apalagi sekarang semua""nya di ambil sendiri. Bagi yang gak faham ketentuan SOP nya ya susah.","Mienya udah gak seenak dulu entah kenapa ada yang kurang, harganya yang di cantumkan di papan beda sama yang di bayar, tetep murah si, dan parkir mobilnya susah apalagi sekarang semua""nya di ambil sendiri. Bagi yang gak faham ketentuan SOP nya ya susah.",negatif,0,train,43,0,5,positif,Ya,10 bulan lalu
+231,"Meskipun di Pekalongan udah ada 2 cabang, tapi 22nya selalu rame dan antri panjang. Menurutku emang gacoan tuh cocok untuk semua kalangan, harganya under 10k an tapi soal rasa juga pas 😍","Meskipun di Pekalongan udah ada 2 cabang, tapi 22nya selalu rame dan antri panjang. Menurutku emang gacoan tuh cocok untuk semua kalangan, harganya under 10k an tapi soal rasa juga pas",positif,2,train,31,1,5,positif,Tidak,10 bulan lalu
+232,"murah banget dan enak, pelayannya sangat cekatan semua.","murah banget dan enak, pelayannya sangat cekatan semua.",positif,2,val,8,0,5,positif,Tidak,Diedit 10 bulan lalu
+233,Lokasi strategis parkir luas harga pas pokoknya puas untuk weekend jam buka sampai jam 1.30 pagi mantap,Lokasi strategis parkir luas harga pas pokoknya puas untuk weekend jam buka sampai jam 1.30 pagi mantap,positif,2,train,17,0,5,positif,Tidak,10 bulan lalu
+234,Enak murah tempatnya nyaman staf ramah2 dan super gercep,Enak murah tempatnya nyaman staf ramah2 dan super gercep,positif,2,train,9,0,5,positif,Tidak,Diedit 10 bulan lalu
+235,Makin rame Tambah jam buka nya,Makin rame Tambah jam buka nya,netral,1,train,6,0,5,positif,Ya,Diedit 10 bulan lalu
+236,udh bilang pesen es teh dua malah di dikasinya 1 gmn si😘💗🫰,udh bilang pesen es teh dua malah di dikasinya 1 gmn si,negatif,0,val,12,1,3,netral,Ya,10 bulan lalu
+237,Pelayanan lama makanan datang setelah minuman es ajur lebur!!!!!,Pelayanan lama makanan datang setelah minuman es ajur lebur!!,negatif,0,train,9,0,1,negatif,Tidak,10 bulan lalu
+238,Makanannya sangat enak cepat ramah,Makanannya sangat enak cepat ramah,positif,2,train,5,0,5,positif,Tidak,11 bulan lalu
+239,tambahkan beberapa kursi agar ngga kesempitan yang lainya kak,tambahkan beberapa kursi agar ngga kesempitan yang lainya kak,netral,1,val,9,0,4,positif,Ya,11 bulan lalu
+240,pelayanan ramah,pelayanan ramah,positif,2,train,2,0,5,positif,Tidak,11 bulan lalu
+242,jos gandos,jos gandos,positif,2,test,2,0,5,positif,Tidak,11 bulan lalu
+243,"Baru aja td sore nyoba makan di tmpt nya lgsg, lumayan kaget karna pesanan nya pake nomer dan ada alarm nya GT klo udah jadi pesanan nya . Kk nya baik"", krna baru pertma JD agak bingung , tp kita di dampingi dr mulai","Baru aja td sore nyoba makan di tmpt nya lgsg, lumayan kaget karna pesanan nya pake nomer dan ada alarm nya GT klo udah jadi pesanan nya . Kk nya baik"", krna baru pertma JD agak bingung , tp kita di dampingi dr mulai",positif,2,test,44,1,5,positif,Tidak,11 bulan lalu
+244,Agak ribet ya sekarang minya harus di ambil sendiri nggak kaya dulu cuma minumannya selisih bunyinya cuma sebentar tapi kudu bolak balik,Agak ribet ya sekarang minya harus di ambil sendiri nggak kaya dulu cuma minumannya selisih bunyinya cuma sebentar tapi kudu bolak balik,negatif,0,train,22,0,5,positif,Ya,11 bulan lalu
+245,"ENAKKK, sayang kalo kesini kadang air nya matii :( pelayanan nya oke sichh 🤭👍🏻👍🏻","ENAKK, sayang kalo kesini kadang air nya matii :( pelayanan nya oke sichh",positif,2,test,13,1,5,positif,Tidak,11 bulan lalu
+246,"aku imut, anu enak banget loveyou gacoan JOSS GANDOSSS josjiss mantap Roso GANYENKS","aku imut, anu enak banget loveyou gacoan JOSS GANDOSS josjiss mantap Roso GANYENKS",positif,2,train,13,0,5,positif,Tidak,11 bulan lalu
+247,mantap jos roso,mantap jos roso,positif,2,train,3,0,5,positif,Tidak,11 bulan lalu
+248,good job pelayanan nya ramah,good job pelayanan nya ramah,positif,2,train,5,0,5,positif,Tidak,11 bulan lalu
+249,"Enakkk pedes nya beneran pedes, pelayanan nya juga ramahhh sekaliii baik","Enakk pedes nya beneran pedes, pelayanan nya juga ramahh sekalii baik",positif,2,train,11,0,5,positif,Tidak,11 bulan lalu
+250,Makanannya konsisten dan tetap enak,Makanannya konsisten dan tetap enak,positif,2,train,5,0,5,positif,Tidak,11 bulan lalu
+251,enakkkkkkkkkkk,enakk,positif,2,train,1,0,5,positif,Tidak,11 bulan lalu
+252,Pelayanan oke banget sekarang dan bersih juga,Pelayanan oke banget sekarang dan bersih juga,positif,2,test,7,0,5,positif,Tidak,11 bulan lalu
+253,"Gacoan the best, rasanya tidak pernah berubah dari dulu","Gacoan the best, rasanya tidak pernah berubah dari dulu",positif,2,val,9,0,5,positif,Tidak,11 bulan lalu
+254,rekomendasi banget buat kalian yang suka pedes buat makan disini gaissss!,rekomendasi banget buat kalian yang suka pedes buat makan disini gaiss!,positif,2,train,11,0,5,positif,Tidak,11 bulan lalu
+255,"untuk so far bagus, pelayanan oke . cuma perbumbuan tiap orang beda resep manis dan pedasnya","untuk so far bagus, pelayanan oke . cuma perbumbuan tiap orang beda resep manis dan pedasnya",positif,2,train,16,0,5,positif,Tidak,Diedit 11 bulan lalu
+256,"Layanan cepat,tempatnya nyaman","Layanan cepat,tempatnya nyaman",positif,2,train,3,0,5,positif,Tidak,Diedit 11 bulan lalu
+257,Mantap buat nongki.,Mantap buat nongki.,positif,2,train,3,0,5,positif,Tidak,11 bulan lalu
+258,Sudah berkali2 kesini... Nyaman buat ngumpul,Sudah berkali2 kesini.. Nyaman buat ngumpul,positif,2,val,6,0,4,positif,Tidak,11 bulan lalu
+259,Enak makanannya Asik tempatnya buat kumpul bareng sama teman 👍,Enak makanannya Asik tempatnya buat kumpul bareng sama teman,positif,2,val,9,1,5,positif,Tidak,11 bulan lalu
+260,"Alhamdulillah untuk citarasa sangat enak, kebersihan oke, pokoke josh","Alhamdulillah untuk citarasa sangat enak, kebersihan oke, pokoke josh",positif,2,val,9,0,5,positif,Tidak,11 bulan lalu
+261,"Makanannya enak, tempatnya luas dan nyaman","Makanannya enak, tempatnya luas dan nyaman",positif,2,train,6,0,5,positif,Tidak,11 bulan lalu
+262,"overall good pelayanan bagus, paling tambahan barcode sama sterofoam diganti dengan box ya. thx","overall good pelayanan bagus, paling tambahan barcode sama sterofoam diganti dengan box ya. thx",positif,2,train,14,0,5,positif,Tidak,11 bulan lalu
+263,Makanya enak,Makanya enak,positif,2,test,2,0,5,positif,Tidak,11 bulan lalu
+265,"pelayanan ramah, mienya enak seperti biasa, rasa tidak berubah keren sekali✨","pelayanan ramah, mienya enak seperti biasa, rasa tidak berubah keren sekali",positif,2,train,11,0,5,positif,Tidak,11 bulan lalu
+266,Memuaskan,Memuaskan,positif,2,train,1,0,5,positif,Tidak,11 bulan lalu
+267,pelayanan bagus tempat bersih,pelayanan bagus tempat bersih,positif,2,train,4,0,5,positif,Tidak,11 bulan lalu
+268,Pelayanan kurang baik. Terutama untuk kuantitas banyak.,Pelayanan kurang baik. Terutama untuk kuantitas banyak.,negatif,0,train,7,0,5,positif,Ya,11 bulan lalu
+269,"Enak bangettt, suasananya bagusss","Enak bangett, suasananya baguss",positif,2,train,4,0,5,positif,Tidak,11 bulan lalu
+270,Pengalaman menyenangkan priti priti,Pengalaman menyenangkan priti priti,positif,2,train,4,0,5,positif,Tidak,11 bulan lalu
+271,Tempat nyaaa nyaman powl dan enakkk powl,Tempat nyaa nyaman powl dan enakk powl,positif,2,train,7,0,5,positif,Tidak,11 bulan lalu
+272,Sebenarnya nya suasana Bagus Nyaman tapi sayang toiletnya airnya suka mati hari ini Dimsum Dingin Tolong diperbaiki terimakasih,Sebenarnya nya suasana Bagus Nyaman tapi sayang toiletnya airnya suka mati hari ini Dimsum Dingin Tolong diperbaiki terimakasih,netral,1,train,18,0,5,positif,Ya,11 bulan lalu
+273,cita rasa yang enak,cita rasa yang enak,positif,2,train,4,0,5,positif,Tidak,11 bulan lalu
+274,nyaman,nyaman,positif,2,val,1,0,5,positif,Tidak,11 bulan lalu
+275,bagus semuanya,bagus semuanya,positif,2,train,2,0,5,positif,Tidak,11 bulan lalu
+276,"enak,pelayanan cepat, murah👍🏻","enak,pelayanan cepat, murah",positif,2,val,3,1,5,positif,Tidak,11 bulan lalu
+277,"Aku gak pernah bosen, harus wajib makan disini 😭😭🙏","Aku gak pernah bosen, harus wajib makan disini",positif,2,train,8,1,5,positif,Tidak,11 bulan lalu
+278,"Rasa yg enak, tempat yang naman dengan harga terjangkau. Sangat worth it","Rasa yg enak, tempat yang naman dengan harga terjangkau. Sangat worth it",positif,2,train,12,0,5,positif,Tidak,setahun lalu
+279,"lokasinya sangat strategis dekat dengan kimia farma,bang mandiri,bank BNI,ngak perlu antri harganya murah dan rasanya enak","lokasinya sangat strategis dekat dengan kimia farma,bang mandiri,bank BNI,ngak perlu antri harganya murah dan rasanya enak",positif,2,train,16,0,5,positif,Tidak,setahun lalu
+280,Menarik,Menarik,positif,2,train,1,0,5,positif,Tidak,setahun lalu
+281,Oke lah,Oke lah,netral,1,train,2,0,5,positif,Ya,setahun lalu
+282,Tisunya Udah Punah.,Tisunya Udah Punah.,negatif,0,train,3,0,5,positif,Ya,setahun lalu
+283,"Heraaan, udah ngantri pas mau pesen udah lama , sekarang apa² di suruh ngambil sendiri Mending kalo makanan sama minumanya jadi bareng, ini makanan udah jadi minum","Heraan, udah ngantri pas mau pesen udah lama , sekarang apa² di suruh ngambil sendiri Mending kalo makanan sama minumanya jadi bareng, ini makanan udah jadi minum",negatif,0,test,27,1,5,positif,Ya,Diedit setahun lalu
+284,"untuk pelayanan sangat menyenangkan, sangat mantap suasana juga nyaman semoga untuk kedepannya makin berkembang lagi dan tambah rame","untuk pelayanan sangat menyenangkan, sangat mantap suasana juga nyaman semoga untuk kedepannya makin berkembang lagi dan tambah rame",positif,2,val,18,0,5,positif,Tidak,setahun lalu
+285,"Baik memuaskan ,sempurna enak bnged🥰,sangat ramah juga pelayan nnya ga nyesel dteng kesini","Baik memuaskan ,sempurna enak bnged ,sangat ramah juga pelayan nnya ga nyesel dteng kesini",positif,2,train,14,1,5,positif,Tidak,setahun lalu
+286,Enak pangsitnya. Mie lumayan. Tp memang harus sabar krn antrinya ruar biasa apalagi weekend. Udah take away biar cepet tp ternyata lama juga krn masih banyak pesenan layanan kurir makanan yg pada ngantri juga. Kapok ama ngantrinya tp gak,Enak pangsitnya. Mie lumayan. Tp memang harus sabar krn antrinya ruar biasa apalagi weekend. Udah take away biar cepet tp ternyata lama juga krn masih banyak pesenan layanan kurir makanan yg pada ngantri juga. Kapok ama ngantrinya tp gak,netral,1,train,39,1,5,positif,Ya,setahun lalu
+287,mohon maaf makanan nya enak semua tp mie nya menurut saya standar kaya migoreng biasa tempatnya ok parkirannya selalu penuh apalagi hari libur,mohon maaf makanan nya enak semua tp mie nya menurut saya standar kaya migoreng biasa tempatnya ok parkirannya selalu penuh apalagi hari libur,netral,1,train,23,0,5,positif,Ya,setahun lalu
+288,"Tempatnya nyaman, bersih. Untuk makanannya juga rekomended banget","Tempatnya nyaman, bersih. Untuk makanannya juga rekomended banget",positif,2,val,8,0,5,positif,Tidak,setahun lalu
+289,UDANG KEJU BEST BEST BEST,UDANG KEJU BEST BEST BEST,positif,2,train,5,0,5,positif,Tidak,setahun lalu
+290,sangat worthit guysss,sangat worthit guyss,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+291,"akuu sukaa pelayanan nyaa, samaaa harganyaa jugaa murahh, bisaa jadi tempat untuk makan keluargaa jugaa😍😍","akuu sukaa pelayanan nyaa, samaa harganyaa jugaa murahh, bisaa jadi tempat untuk makan keluargaa jugaa",positif,2,train,15,1,5,positif,Tidak,setahun lalu
+292,Ramai dan enak,Ramai dan enak,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+293,"pelayanannya oke, tempatnya strategis","pelayanannya oke, tempatnya strategis",positif,2,train,4,0,5,positif,Tidak,setahun lalu
+294,Pelayanan oke,Pelayanan oke,positif,2,train,2,0,5,positif,Tidak,setahun lalu
+295,ramai,ramai,netral,1,train,1,0,5,positif,Ya,setahun lalu
+296,untuk menu sangat menarik karena harga terjangkau suasana pas untuk pecinta mie dan tempat sangat bersih. saran dari saya adakan mie gacoan level 5 dan 7,untuk menu sangat menarik karena harga terjangkau suasana pas untuk pecinta mie dan tempat sangat bersih. saran dari saya adakan mie gacoan level 5 dan 7,positif,2,val,26,0,5,positif,Tidak,setahun lalu
+297,mie nya enakk murah deket rumah juga,mie nya enakk murah deket rumah juga,positif,2,train,7,0,5,positif,Tidak,setahun lalu
+298,Selalu bikin BM😍,Selalu bikin BM,positif,2,val,3,1,5,positif,Tidak,setahun lalu
+299,"sangat nyaman dan enak juga mie nya bikin candu ,apalagi udang keju saya suka banget, cuman kenapa sekarang mie nya bawa sendiri kalau di lantai atas lumyn agak takut bawa nya, kalau bisa dari pelayan aja yah 😭🙏🏻","sangat nyaman dan enak juga mie nya bikin candu ,apalagi udang keju saya suka banget, cuman kenapa sekarang mie nya bawa sendiri kalau di lantai atas lumyn agak takut bawa nya, kalau bisa dari pelayan aja yah",positif,2,test,37,1,5,positif,Tidak,setahun lalu
+300,"tempatnya bagus,nyaman,pelayanannya ramah dan cepat, makanannya enak dan pedesnya pas","tempatnya bagus,nyaman,pelayanannya ramah dan cepat, makanannya enak dan pedesnya pas",positif,2,val,10,0,5,positif,Tidak,setahun lalu
+301,seru menyenangkan sekalian buat vidio tugas sekolah tempatnya bagus cocok banget,seru menyenangkan sekalian buat vidio tugas sekolah tempatnya bagus cocok banget,positif,2,train,11,0,5,positif,Tidak,setahun lalu
+302,Kok sekarang sistemnya ngambil sendiri ya,Kok sekarang sistemnya ngambil sendiri ya,netral,1,train,6,0,5,positif,Ya,setahun lalu
+303,tempat bagus dan enak+ murah makanan disini,tempat bagus dan enak+ murah makanan disini,positif,2,test,7,0,5,positif,Tidak,setahun lalu
+304,pelayanan yaaa baikk,pelayanan yaa baikk,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+305,Tempat terenak gacoan itu gacoan cabang sini di rekomendasikan,Tempat terenak gacoan itu gacoan cabang sini di rekomendasikan,positif,2,val,9,0,5,positif,Tidak,setahun lalu
+306,enak murah,enak murah,positif,2,train,2,0,5,positif,Tidak,setahun lalu
+308,"Minta tolong nanti level nya, di pasin ya mba, makasihh enakk bgttt mba","Minta tolong nanti level nya, di pasin ya mba, makasihh enakk bgtt mba",positif,2,train,13,0,4,positif,Tidak,setahun lalu
+309,"pelayanannya baik, ramah","pelayanannya baik, ramah",positif,2,test,3,0,5,positif,Tidak,setahun lalu
+310,Baik sekali,Baik sekali,positif,2,train,2,0,5,positif,Tidak,setahun lalu
+311,Mie gacoan the best enak semua😍🤩,Mie gacoan the best enak semua,positif,2,val,6,1,5,positif,Tidak,setahun lalu
+312,Terbaik,Terbaik,positif,2,train,1,0,5,positif,Tidak,setahun lalu
+313,"tempatnya enak, pelayanannya cepat, staf nya ramah","tempatnya enak, pelayanannya cepat, staf nya ramah",positif,2,train,7,0,5,positif,Tidak,setahun lalu
+314,"baguss bersih rapihhh, makanannya enak","baguss bersih rapihh, makanannya enak",positif,2,train,5,0,5,positif,Tidak,setahun lalu
+315,"enakk bangetttt, puas bangett","enakk bangett, puas bangett",positif,2,val,4,0,5,positif,Tidak,setahun lalu
+316,Sejauh ini gacoan menjadi pilihan tempat yg recommend dari segi keterjangkauan dan fasilitasi yang cukup. Perlu lebih diperbaikinya lagii timing waktu pembersihan lingkungan supaya kostumer masih tetap nyaman menikmati hidangan.,Sejauh ini gacoan menjadi pilihan tempat yg recommend dari segi keterjangkauan dan fasilitasi yang cukup. Perlu lebih diperbaikinya lagii timing waktu pembersihan lingkungan supaya kostumer masih tetap nyaman menikmati hidangan.,netral,1,train,30,0,5,positif,Ya,setahun lalu
+317,baik,baik,positif,2,val,1,0,5,positif,Tidak,setahun lalu
+318,LOVEE GACOAN💐💐🫶💕💕🤍,LOVEE GACOAN,positif,2,train,2,1,5,positif,Tidak,setahun lalu
+319,sangatt nyamann dan enak makananya,sangatt nyamann dan enak makananya,positif,2,train,5,0,5,positif,Tidak,setahun lalu
+320,baru pertama ini si pelayanan nya lama bgt nunggu hampir sejam makanan ngg dateng² padahl costumer lain ngga nunggu lama,baru pertama ini si pelayanan nya lama bgt nunggu hampir sejam makanan ngg dateng² padahl costumer lain ngga nunggu lama,negatif,0,train,20,0,5,positif,Ya,setahun lalu
+321,"gacoan best, cuma ngantri nya aja harus sabar banget banget😭","gacoan best, cuma ngantri nya aja harus sabar banget banget",positif,2,val,10,1,5,positif,Tidak,setahun lalu
+322,Panas banget kalo sore,Panas banget kalo sore,negatif,0,train,4,0,4,positif,Ya,setahun lalu
+323,sering banget kesini....pas lagi sedih mesti pngen makan mie pedes,sering banget kesini..pas lagi sedih mesti pngen makan mie pedes,positif,2,train,10,0,5,positif,Tidak,setahun lalu
+324,"Mantap jos gandos mantul, enak enak buangeetttt","Mantap jos gandos mantul, enak enak buangeett",positif,2,test,7,0,5,positif,Tidak,setahun lalu
+325,"Pelayanan ramah,tempat bersih, makanan wort it untuk dibeli","Pelayanan ramah,tempat bersih, makanan wort it untuk dibeli",positif,2,train,8,0,5,positif,Tidak,setahun lalu
+326,mantabb,mantabb,positif,2,train,1,0,5,positif,Tidak,setahun lalu
+327,Tambahan untuk toilet bawah,Tambahan untuk toilet bawah,netral,1,train,4,0,5,positif,Ya,setahun lalu
+328,Tambahin kipas angin biar gak panas sama toilet untuk lantai bawah,Tambahin kipas angin biar gak panas sama toilet untuk lantai bawah,netral,1,train,11,0,5,positif,Ya,setahun lalu
+329,saya pesan minuman lama bgt gk bunyi” akhirnya di anterin trus pesanannya kurang air mineral saya ngomong kata masnya mau di anterin saya tungguin sampe 1 jam gk datang juga akhirnya saya tinggal pulang👎🏻,saya pesan minuman lama bgt gk bunyi” akhirnya di anterin trus pesanannya kurang air mineral saya ngomong kata masnya mau di anterin saya tungguin sampe 1 jam gk datang juga akhirnya saya tinggal pulang,negatif,0,test,34,1,5,positif,Ya,setahun lalu
+330,enak cocok,enak cocok,positif,2,train,2,0,5,positif,Tidak,setahun lalu
+331,"Tempatnya nyaman, pelayanannya ramah, dan menunya enak2 👍🏻","Tempatnya nyaman, pelayanannya ramah, dan menunya enak2",positif,2,test,7,1,5,positif,Tidak,setahun lalu
+332,"First time ke Gacoan pekalongan, tempatnya bersih, pelayannya cukup cepat.","First time ke Gacoan pekalongan, tempatnya bersih, pelayannya cukup cepat.",positif,2,train,10,0,5,positif,Tidak,setahun lalu
+333,Nunggu Lama. Harga ya Mahal Porsinya Dikit.,Nunggu Lama. Harga ya Mahal Porsinya Dikit.,negatif,0,val,7,1,5,positif,Ya,setahun lalu
+334,"Makanannya enak, pelayanannya juga ramah","Makanannya enak, pelayanannya juga ramah",positif,2,test,5,0,5,positif,Tidak,setahun lalu
+335,"PALINGG ENAK MANTAP, DAN MAS MAS NYA GANTENG GAGAH TOPP😎👍👍","PALINGG ENAK MANTAP, DAN MAS MAS NYA GANTENG GAGAH TOPP",positif,2,train,10,1,5,positif,Tidak,setahun lalu
+336,Tempat nya nyaman pelayanannya juga mantap,Tempat nya nyaman pelayanannya juga mantap,positif,2,val,6,0,5,positif,Tidak,setahun lalu
+337,"mau tanya, apa di gacoan boleh merokok ya pas dimeja makan nya? pengen tau aja, soalnya kemarin aku ke gacoan agak kurang aja pelayanannya ada orang ngrokok ko ga ditegur dulu, mlh ngrokok nya didepan anak kecil, tp masih bisa ditoleran","mau tanya, apa di gacoan boleh merokok ya pas dimeja makan nya? pengen tau aja, soalnya kemarin aku ke gacoan agak kurang aja pelayanannya ada orang ngrokok ko ga ditegur dulu, mlh ngrokok nya didepan anak kecil, tp masih bisa ditoleran",negatif,0,train,41,1,5,positif,Ya,Diedit setahun lalu
+339,"kaca toiletnya kurang bersih dan toiletnya ga ada tisu, pelayanan obnya ga satset pas itu aku udh dpt meja dan meja itu blm dibersihin msh ada tempat gacoan dll","kaca toiletnya kurang bersih dan toiletnya ga ada tisu, pelayanan obnya ga satset pas itu aku udh dpt meja dan meja itu blm dibersihin msh ada tempat gacoan dll",negatif,0,train,29,0,5,positif,Ya,setahun lalu
+340,Udah bagus si ga lama antrinya mantappp,Udah bagus si ga lama antrinya mantapp,positif,2,train,7,0,5,positif,Tidak,setahun lalu
+341,"Mie Gacoan Pekalongan Tempatnya bagus & kekinian,tersedia spot2 foto Instagramable yg bikin tempatnya rame pengunjung.","Mie Gacoan Pekalongan Tempatnya bagus & kekinian,tersedia spot2 foto Instagramable yg bikin tempatnya rame pengunjung.",positif,2,test,15,1,5,positif,Tidak,Diedit setahun lalu
+342,"Tempat yang nyaman untuk nongkrong, tempatnya luas, pelayanan cepat dan makanannya enak","Tempat yang nyaman untuk nongkrong, tempatnya luas, pelayanan cepat dan makanannya enak",positif,2,train,12,0,5,positif,Tidak,setahun lalu
+343,"kecewa,kenapa bungkus nya pake sterofoam,pdhal kan gak sehat ya, apalagi kalo makanannya panas,gak kaya mie gacoan yg lain,yg pake box kardus gacoan,udah kaya beli mie dipinggir jalan aja,apakah kaya gini di Pekalongan doang,di semua gacoan yg ada di Karawang gak ada tuh yg pake sterofoam.","kecewa,kenapa bungkus nya pake sterofoam,pdhal kan gak sehat ya, apalagi kalo makanannya panas,gak kaya mie gacoan yg lain,yg pake box kardus gacoan,udah kaya beli mie dipinggir jalan aja,apakah kaya gini di Pekalongan doang,di semua gacoan yg ada di Karawang gak ada tuh yg pake sterofoam.",negatif,0,train,45,0,5,positif,Ya,setahun lalu
+345,Puass puoolll...,Puass puooll..,positif,2,train,2,0,5,positif,Tidak,setahun lalu
+346,"tempatnya kotor bawah meja, kan sya nambah es batu, nah gelasnya itu rasanya kya masih ada sdikit sisa minyak jdinya gaenak","tempatnya kotor bawah meja, kan sya nambah es batu, nah gelasnya itu rasanya kya masih ada sdikit sisa minyak jdinya gaenak",negatif,0,train,21,0,5,positif,Ya,setahun lalu
+347,"Pelayanannya tolong ditingkatkan lagi! Jikalau memang tidak boleh membawa makanan dan minuman dari luar, tolong","Pelayanannya tolong ditingkatkan lagi! Jikalau memang tidak boleh membawa makanan dan minuman dari luar, tolong",negatif,0,test,15,1,5,positif,Ya,setahun lalu
+348,"Saya biasanya pergi ke restoran Gacoan satu atau dua kali sebulan bersama teman-teman. Di sana, saya memesan Gacoan level 1 dan minum es teklek. Saya suka tempat ini karena sangat cocok untuk makanan pedas dan suasananya nyaman untuk","Saya biasanya pergi ke restoran Gacoan satu atau dua kali sebulan bersama teman-teman. Di sana, saya memesan Gacoan level 1 dan minum es teklek. Saya suka tempat ini karena sangat cocok untuk makanan pedas dan suasananya nyaman untuk",positif,2,train,38,1,5,positif,Tidak,setahun lalu
+349,bersih tempatnya dan cpet pelayanannya,bersih tempatnya dan cpet pelayanannya,positif,2,val,5,0,5,positif,Tidak,setahun lalu
+350,Tidak untuk dikunjungi,Tidak untuk dikunjungi,negatif,0,train,3,0,1,negatif,Tidak,setahun lalu
+351,Tidak weekend tetap ramai.,Tidak weekend tetap ramai.,netral,1,train,4,0,5,positif,Ya,Diedit setahun lalu
+353,Bagus !,Bagus !,positif,2,train,2,0,5,positif,Tidak,setahun lalu
+354,pesen udang keju + siomay l adari jan 14.39 baru dateng jam 15.31 itu pun disamperin,pesen udang keju + siomay l adari jan 14.39 baru dateng jam 15.31 itu pun disamperin,negatif,0,test,16,0,5,positif,Ya,setahun lalu
+355,entah udah ke berapa puluh kali aku ke GACOAN Sejauh ini masakan mie terfavorit ya cuma GACOAN✨,entah udah ke berapa puluh kali aku ke GACOAN Sejauh ini masakan mie terfavorit ya cuma GACOAN,positif,2,train,17,0,5,positif,Tidak,setahun lalu
+356,selalu ramai,selalu ramai,netral,1,train,2,0,5,positif,Ya,Diedit setahun lalu
+357,"untuk pelayanan,tempat,makanan oke tak kasih bintang 1 karena tukang parkir nya udh dikasih uang bukannya bantu buat muterin kendaraan malah nyelonong aja","untuk pelayanan,tempat,makanan oke tak kasih bintang 1 karena tukang parkir nya udh dikasih uang bukannya bantu buat muterin kendaraan malah nyelonong aja",negatif,0,test,22,0,5,positif,Ya,setahun lalu
+358,Pelayanan tidak baik 👎,Pelayanan tidak baik,negatif,0,train,3,1,5,positif,Ya,setahun lalu
+359,Kecewa bangett pemesanan hari ini gacoan urip sumoharjo pekalongan. Pertama satu pesenanan udang rambutan tanpa sterofoam dan hanya diletakan di plastik gitu saja.,Kecewa bangett pemesanan hari ini gacoan urip sumoharjo pekalongan. Pertama satu pesenanan udang rambutan tanpa sterofoam dan hanya diletakan di plastik gitu saja.,negatif,0,train,23,1,5,positif,Ya,setahun lalu
+360,"Sangat tidak ramah, ini kali kedua saya kesini tapi ya bagusan di likemi dan wizmi","Sangat tidak ramah, ini kali kedua saya kesini tapi ya bagusan di likemi dan wizmi",negatif,0,test,15,0,1,negatif,Tidak,setahun lalu
+361,"udang kejunya enakk, dibanyakin kejunya dongg🤭🤭","udang kejunya enakk, dibanyakin kejunya dongg",positif,2,train,6,1,5,positif,Tidak,setahun lalu
+362,Oke,Oke,positif,2,test,1,0,5,positif,Tidak,setahun lalu
+363,Rekomendasi,Rekomendasi,positif,2,train,1,0,4,positif,Tidak,setahun lalu
+364,Seperti biasa kalo pas rame ya kurang nyaman. Tp overall bersih dan enak makanannya khas gacoan,Seperti biasa kalo pas rame ya kurang nyaman. Tp overall bersih dan enak makanannya khas gacoan,positif,2,val,16,0,5,positif,Tidak,setahun lalu
+365,Lumpia nya enakk,Lumpia nya enakk,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+366,Alat untuk ambil minuman nya ga nyala yang lain udah dapet minum an saya sampe nunggu 30 menit ga dapet minuman,Alat untuk ambil minuman nya ga nyala yang lain udah dapet minum an saya sampe nunggu 30 menit ga dapet minuman,negatif,0,train,21,0,5,positif,Ya,setahun lalu
+367,minuman kelupaan nunggu setengah jam lebih,minuman kelupaan nunggu setengah jam lebih,negatif,0,train,6,0,1,negatif,Tidak,setahun lalu
+368,Minuman datang lama udah 30 menit nunggu,Minuman datang lama udah 30 menit nunggu,negatif,0,train,7,0,2,negatif,Tidak,setahun lalu
+371,Makanannya enak2. Pelayanan baik. Suasana rame seperti biasa dan panas banget woyy. Makan pedes di tempat panas cukup challenging. Makanya aku prefer pesen take away.,Makanannya enak2. Pelayanan baik. Suasana rame seperti biasa dan panas banget woyy. Makan pedes di tempat panas cukup challenging. Makanya aku prefer pesen take away.,positif,2,test,25,0,5,positif,Tidak,setahun lalu
+372,"ga enak, beli varian gacoan tp yang dateng warnya putih dan ga ada rasanya. gacoan paling aneh rasanya dr semua outlet yg pernah dicoba gaenak.","ga enak, beli varian gacoan tp yang dateng warnya putih dan ga ada rasanya. gacoan paling aneh rasanya dr semua outlet yg pernah dicoba gaenak.",negatif,0,train,25,0,5,positif,Ya,setahun lalu
+373,"Enak, tempatnya nyaman","Enak, tempatnya nyaman",positif,2,train,3,0,5,positif,Tidak,setahun lalu
+374,"Sangat cocok sekali untuk kesini bersama keluarga,teman,saudara dan pacar","Sangat cocok sekali untuk kesini bersama keluarga,teman,saudara dan pacar",positif,2,train,9,0,5,positif,Tidak,setahun lalu
+375,ada kecoak nya,ada kecoak nya,negatif,0,test,3,0,5,positif,Ya,setahun lalu
+376,Enak poll pye banget,Enak poll pye banget,positif,2,train,4,0,5,positif,Tidak,setahun lalu
+377,Nyaman buat hangout sama bestie,Nyaman buat hangout sama bestie,positif,2,train,5,0,5,positif,Tidak,setahun lalu
+379,"Pesen 14.39 WIB. 3 kali secara berkala tanya ke petugas pengambilan take away dijawab belum terus. Hingga pukul 16.15 WIB makanan dine in sudah habis, pesanan take away dibilang BELUM selesai dibuatkan. Hingga saya komplain baru dibuatkan.","Pesen 14.39 WIB. 3 kali secara berkala tanya ke petugas pengambilan take away dijawab belum terus. Hingga pukul 16.15 WIB makanan dine in sudah habis, pesanan take away dibilang BELUM selesai dibuatkan. Hingga saya komplain baru dibuatkan.",negatif,0,train,37,1,5,positif,Ya,setahun lalu
+380,rasanya mantap pol,rasanya mantap pol,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+381,"Tempat sangat nyaman untuk makan,pelayanannya juga sangat cepat dan ramah.. recommended banget","Tempat sangat nyaman untuk makan,pelayanannya juga sangat cepat dan ramah.. recommended banget",positif,2,train,12,0,5,positif,Tidak,setahun lalu
+382,Pesanan tidak sesuai Layanan tidak sesuai rekues pesanan,Pesanan tidak sesuai Layanan tidak sesuai rekues pesanan,negatif,0,test,8,0,5,positif,Ya,setahun lalu
+383,"Kesini weekday mau menjelang siang, kondisi gak terlalu rame. Ada toiletnya juga di lantai dua lurusan tangga, toiletnya bersih & wangi. Untuk minuman dan dimsum self service dan nampannya ditumpuk di satu tempat. Direkomendasikan beli dimsum pas rame buat cemil² karena mie nya dateng agak cukup lama.","Kesini weekday mau menjelang siang, kondisi gak terlalu rame. Ada toiletnya juga di lantai dua lurusan tangga, toiletnya bersih & wangi. Untuk minuman dan dimsum self service dan nampannya ditumpuk di satu tempat. Direkomendasikan beli dimsum pas rame buat cemil² karena mie nya dateng agak cukup lama.",netral,1,train,47,0,5,positif,Ya,setahun lalu
+384,makanannya enak tpi yg mengangu itu musiknya terlalu kencang banget tolong di kecilkan dan pesan udang rambutan dapetnya yg udah dingin agak gosong sedikit,makanannya enak tpi yg mengangu itu musiknya terlalu kencang banget tolong di kecilkan dan pesan udang rambutan dapetnya yg udah dingin agak gosong sedikit,netral,1,val,24,0,5,positif,Ya,setahun lalu
+385,"cepet si kataku, cuma males antri aja","cepet si kataku, cuma males antri aja",netral,1,test,7,0,5,positif,Ya,setahun lalu
+386,Gajelas.,Gajelas.,negatif,0,test,1,0,5,positif,Ya,setahun lalu
+387,"Kenapa sekarang rasanya beda ya mie nya pucat, kecapnya kurang, pedasnya sih oke untuk level 1. tolong sesuai SOP ya karna saya suka bgt sama mie gacoan. Terimakasih","Kenapa sekarang rasanya beda ya mie nya pucat, kecapnya kurang, pedasnya sih oke untuk level 1. tolong sesuai SOP ya karna saya suka bgt sama mie gacoan. Terimakasih",negatif,0,train,28,0,5,positif,Ya,setahun lalu
+388,Lantai atas kenapa tidak boleh ngerokok padahal sirkulasi udara besar,Lantai atas kenapa tidak boleh ngerokok padahal sirkulasi udara besar,negatif,0,val,10,0,5,positif,Ya,setahun lalu
+389,Mantap enk semua makanannya,Mantap enk semua makanannya,positif,2,val,4,0,5,positif,Tidak,setahun lalu
+390,"Rame bgtttt, mienya enak, sayangnya tukang parkirnya nggk ramah sama sekali, jadi rada' nggk suka, tp selain itu semuanya recomendedd","Rame bgtt, mienya enak, sayangnya tukang parkirnya nggk ramah sama sekali, jadi rada' nggk suka, tp selain itu semuanya recomendedd",positif,2,train,20,0,5,positif,Tidak,setahun lalu
+391,"tempatnya cozy, enakk, worth it bgtt","tempatnya cozy, enakk, worth it bgtt",positif,2,test,6,0,5,positif,Tidak,setahun lalu
+392,"Miee nya masih mentah dan menggumpal, keasinan juga, kurang merata rasanya","Miee nya masih mentah dan menggumpal, keasinan juga, kurang merata rasanya",negatif,0,train,11,0,4,positif,Ya,setahun lalu
+393,"Suka dengan pelayanan nya, dan tempat nya juga bersih. Untuk makanan nya tetap enak tidak berubah terutama udang keju nya","Suka dengan pelayanan nya, dan tempat nya juga bersih. Untuk makanan nya tetap enak tidak berubah terutama udang keju nya",positif,2,test,20,0,5,positif,Tidak,setahun lalu
+394,Mohon untuk menertibkan toilet pria dijadikan tempat merokok yg antri mau ke toilet sangat lama ada yg hampir kencing dicelana,Mohon untuk menertibkan toilet pria dijadikan tempat merokok yg antri mau ke toilet sangat lama ada yg hampir kencing dicelana,negatif,0,train,20,0,5,positif,Ya,setahun lalu
+395,Recomend buat nongki,Recomend buat nongki,positif,2,val,3,0,5,positif,Tidak,setahun lalu
+396,"selalu puas klo ke gacoan karna fav gen z bgt wkwk tp kadang rasa pedasnya ga nentu, selalu pesan level 1 tp rasanya beda2😢 tapii tidak apa ttp menjadi makanan favorit😍😍","selalu puas klo ke gacoan karna fav gen z bgt wkwk tp kadang rasa pedasnya ga nentu, selalu pesan level 1 tp rasanya beda2 tapii tidak apa ttp menjadi makanan favorit",positif,2,val,31,1,5,positif,Tidak,setahun lalu
+397,memuaskan tempat nya nyaman bintang 5 pokokknya👍👍👍,memuaskan tempat nya nyaman bintang 5 pokokknya,positif,2,train,7,1,5,positif,Tidak,setahun lalu
+398,"Tempatnya luas dan nyaman, makan & minumannya juga enak","Tempatnya luas dan nyaman, makan & minumannya juga enak",positif,2,train,9,0,5,positif,Tidak,setahun lalu
+399,"Tempat enak buat nongki, adem, pelayanan ramah... Makanannya bersih, recommended banget","Tempat enak buat nongki, adem, pelayanan ramah.. Makanannya bersih, recommended banget",positif,2,train,11,0,5,positif,Tidak,setahun lalu
+400,"Rekomended banget.. Pelayanan ramah, tempatnya cocok atau strategis untuk makanan enak banget pas","Rekomended banget.. Pelayanan ramah, tempatnya cocok atau strategis untuk makanan enak banget pas",positif,2,train,13,0,5,positif,Tidak,setahun lalu
+401,Tempat yang nyaman dan makanannya enak,Tempat yang nyaman dan makanannya enak,positif,2,test,6,0,5,positif,Tidak,setahun lalu
+402,"Tempatnya nyaman,, makanan enak👍🏻👍🏻🥳","Tempatnya nyaman,, makanan enak",positif,2,test,4,1,5,positif,Tidak,setahun lalu
+403,"Pelayanan baik, tempat bersih.","Pelayanan baik, tempat bersih.",positif,2,train,4,0,5,positif,Tidak,setahun lalu
+404,"Tempat, pelayanan dan rasa makanan enak. Ramah² pelayannya. Memuaskan 🥰🙏","Tempat, pelayanan dan rasa makanan enak. Ramah² pelayannya. Memuaskan",positif,2,train,9,1,5,positif,Tidak,setahun lalu
+405,"makanan nya enak, tempatnya juga nyaman","makanan nya enak, tempatnya juga nyaman",positif,2,train,6,0,5,positif,Tidak,setahun lalu
+406,Pelayanannya bagus..tempatnya juga enak buat makan makan sambil ketemu temen 👍👍👍👍,Pelayanannya bagus..tempatnya juga enak buat makan makan sambil ketemu temen,positif,2,train,10,1,5,positif,Tidak,setahun lalu
+407,Pelayanan ramah bgt,Pelayanan ramah bgt,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+408,bintangg 100000😍,bintangg 100,positif,2,train,2,1,5,positif,Tidak,setahun lalu
+409,"Menurutku kayak kurang bumbu, tolong bumbunya ditambahin biar ga hambar, untuk pangsitnya tetap enak seperti pada gacoan umumnya. Terus aneka dimsumnya juga enak, apalagi udang keju the best sih, favoritku kalo ke gacoan wkwk. Saat saya","Menurutku kayak kurang bumbu, tolong bumbunya ditambahin biar ga hambar, untuk pangsitnya tetap enak seperti pada gacoan umumnya. Terus aneka dimsumnya juga enak, apalagi udang keju the best sih, favoritku kalo ke gacoan wkwk. Saat saya",netral,1,test,36,1,5,positif,Ya,setahun lalu
+410,Murah enak👍🏻,Murah enak,positif,2,train,2,1,5,positif,Tidak,setahun lalu
+411,Murah enak good👍🏻,Murah enak good,positif,2,train,3,1,5,positif,Tidak,setahun lalu
+412,Enak murah pelayanan ramah👍🏻,Enak murah pelayanan ramah,positif,2,val,4,1,5,positif,Tidak,setahun lalu
+413,Enak worth it👌🏻,Enak worth it,positif,2,train,3,1,5,positif,Tidak,setahun lalu
+414,ini kenapa porsi nya semakin sedikit ya? ga kaya dulu banyak porsi nya.,ini kenapa porsi nya semakin sedikit ya? ga kaya dulu banyak porsi nya.,negatif,0,train,13,0,3,netral,Ya,setahun lalu
+415,Nyaman cuma antrian panjang,Nyaman cuma antrian panjang,netral,1,val,4,0,5,positif,Ya,Diedit setahun lalu
+416,Cepat dan aman,Cepat dan aman,positif,2,train,3,0,5,positif,Tidak,setahun lalu
+418,"Udang keju, mie, Thai tea matcha best combination 😁","Udang keju, mie, Thai tea matcha best combination",positif,2,val,8,1,5,positif,Tidak,setahun lalu
+419,Padahal rasanya biasa aja tapi rame trs tiap hari. Ada yang janggal ya??? Masih enakan indomie telor bikinan gw.,Padahal rasanya biasa aja tapi rame trs tiap hari. Ada yang janggal ya?? Masih enakan indomie telor bikinan gw.,negatif,0,train,19,0,5,positif,Ya,setahun lalu
+420,"mantapp gacoan, udang keju nya ter-luvvv luvvv... cocok buat yg mau kumpul sm temen or pcr buat ngedate 🤭","mantapp gacoan, udang keju nya ter-luvv luvv.. cocok buat yg mau kumpul sm temen or pcr buat ngedate",positif,2,train,18,1,5,positif,Tidak,setahun lalu
